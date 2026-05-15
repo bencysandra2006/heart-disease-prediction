@@ -34,4 +34,4 @@ Heart Disease Dataset
 The system predicts whether a patient is likely to have heart disease.
 
 ## Author
-Bency Sandra
+Bency Sandra M
